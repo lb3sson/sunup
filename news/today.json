@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-18",
+ "starter": true,
+ "headline_of_day": "Starter pack: how to read the news like an analyst. Your first live briefing arrives after the morning news job runs.",
+ "board_note": "",
+ "market_board": [],
+ "stories": [
+  {"category": "markets", "headline": "Why stocks jump on a 'beat'", "summary": "Companies report earnings against analysts' consensus forecasts. Shares react to the surprise versus expectations and, often even more, to forward guidance.", "why_it_matters": "In interviews, explain a price move with: what was expected, what happened, and what changed about the future.", "learn": "Guidance: management's forecast for upcoming quarters; a cut can sink a stock even after a beat.", "source": "Sunup starter pack", "url": ""},
+  {"category": "macro", "headline": "Reading a central bank decision", "summary": "Markets usually price the rate decision in advance via futures. The move comes from the statement, the projections and the press conference tone: hawkish (more tightening) or dovish (more easing).", "why_it_matters": "Rate expectations drive bond yields, currencies and equity valuations at the same time.", "learn": "Hawkish vs dovish: leaning toward higher rates to fight inflation vs lower rates to support growth.", "source": "Sunup starter pack", "url": ""},
+  {"category": "geopolitics", "headline": "How a conflict reaches your portfolio", "summary": "Geopolitical shocks travel through energy prices, sanctions, supply chains and safe-haven flows. The first moves are often oil, gold, the dollar and Treasuries.", "why_it_matters": "Ask which commodity, country or supply chain is exposed, and who wins or loses from the price move.", "learn": "Risk-off: investors sell risky assets and buy safe ones like Treasuries, gold, the yen and the Swiss franc.", "source": "Sunup starter pack", "url": ""},
+  {"category": "deals", "headline": "What an M&A headline tells you", "summary": "Deal stories give the price, the premium to the undisturbed share price, how it is funded (cash, stock, debt) and the expected synergies. Target shares jump toward the offer; acquirer shares often dip.", "why_it_matters": "You should be able to ask: is it accretive, is the premium justified, and will regulators allow it?", "learn": "Merger arbitrage: buying the target after an announcement to capture the gap to the offer price.", "source": "Sunup starter pack", "url": ""},
+  {"category": "ai", "headline": "Decoding a model launch", "summary": "AI releases usually cite benchmark scores, context length, price per million tokens and new modalities. The useful questions are what got cheaper or newly possible, and how it was measured.", "why_it_matters": "Compute, pricing and capability shifts move chip stocks, cloud providers and software margins.", "learn": "Tokens: the sub-word units models read and are priced by; roughly 4 characters of English each.", "source": "Sunup starter pack", "url": ""},
+  {"category": "ai_safety", "headline": "Reading a system card", "summary": "Frontier labs publish system cards describing evaluations for dangerous capabilities (bio, cyber, autonomy), red-teaming results and the safeguards applied before release.", "why_it_matters": "Safety commitments increasingly shape regulation, enterprise adoption and what labs are allowed to ship.", "learn": "Responsible scaling policy: a framework tying stronger safeguards to higher capability thresholds.", "source": "Sunup starter pack", "url": ""}
+ ],
+ "quiz": [
+  {"type": "mc", "prompt": "A company beats earnings forecasts but cuts next year's guidance. The stock most likely…", "options": ["rises sharply", "falls", "is unchanged by definition"], "answer": 1, "explain": "Markets price the future; a guidance cut usually outweighs a backward-looking beat."},
+  {"type": "tf", "prompt": "A 'hawkish' central bank is leaning toward higher interest rates.", "options": ["True", "False"], "answer": 0, "explain": "Hawks prioritise fighting inflation."},
+  {"type": "mc", "prompt": "In a sudden risk-off move, which usually rises?", "options": ["Emerging-market stocks", "Gold", "High-yield bonds"], "answer": 1, "explain": "Gold is a classic safe haven."},
+  {"type": "mc", "prompt": "After a cash takeover is announced at a 30% premium, the target's shares typically…", "options": ["trade slightly below the offer price", "fall 30%", "trade far above the offer"], "answer": 0, "explain": "The small gap reflects deal risk and time to close; arbitrageurs trade it."},
+  {"type": "mc", "prompt": "An AI lab cuts its API price per million tokens by 50%. Who benefits most directly?", "options": ["Apps built on that API", "Oil producers", "Mortgage borrowers"], "answer": 0, "explain": "Lower input costs widen margins for products built on the model."},
+  {"type": "tf", "prompt": "System cards describe how a model was tested for dangerous capabilities before release.", "options": ["True", "False"], "answer": 0, "explain": "They document evals, red-teaming and safeguards."}
+ ],
+ "drills": {
+  "es": {"title": "Las noticias en español", "teach": [{"title": "News vocabulary", "body": "**la bolsa** stock market · **los tipos de interés** interest rates · **subir / bajar** to rise / fall · **la subida** the rise · **el Banco Central** central bank"}, {"title": "Reporting verbs", "body": "**Según** el informe… (according to) · **Se espera que** + subjunctive: *Se espera que el banco **suba** los tipos.*"}], "questions": [
+   {"type": "mc", "prompt": "'Los tipos de interés' means…", "options": ["interest rates", "types of interest", "exchange rates"], "answer": 0, "explain": "tipos de interés = interest rates (Spain); tasas in much of Latin America."},
+   {"type": "mc", "prompt": "Se espera que el banco ___ los tipos.", "options": ["sube", "suba", "subir"], "answer": 1, "explain": "Se espera que triggers the subjunctive."},
+   {"type": "mc", "prompt": "'La bolsa cayó un 2%' means…", "options": ["The bag fell 2 metres", "The stock market fell 2%", "The bank lost 2%"], "answer": 1, "explain": "bolsa = stock market; cayó = fell."},
+   {"type": "tf", "prompt": "'Según' means 'according to'.", "options": ["True", "False"], "answer": 0, "explain": "Según los analistas… = according to analysts…"},
+   {"type": "mc", "prompt": "The noun for 'a rise' is…", "options": ["el subir", "la subida", "el subido"], "answer": 1, "explain": "la subida / la bajada."}
+  ]},
+  "fin": {"title": "Expectations vs reality", "teach": [{"title": "Priced in", "body": "Prices reflect what investors **already expect**. News moves markets only when it **differs** from expectations: the 'surprise'."}, {"title": "Where expectations live", "body": "Analyst **consensus** for earnings and data; **futures** for interest rates; **implied volatility** (e.g. the VIX) for expected swings."}], "questions": [
+   {"type": "mc", "prompt": "CPI comes in exactly at consensus. The market reaction is usually…", "options": ["large", "small", "always positive"], "answer": 1, "explain": "No surprise means little new information."},
+   {"type": "mc", "prompt": "Where do traders read expected central bank moves?", "options": ["Rate futures", "Company websites", "Gold prices"], "answer": 0, "explain": "e.g. fed funds futures imply rate probabilities."},
+   {"type": "tf", "prompt": "Good news can push a stock down if investors expected even better.", "options": ["True", "False"], "answer": 0, "explain": "It's about results versus the whisper number."},
+   {"type": "mc", "prompt": "The VIX measures…", "options": ["expected S&P 500 volatility", "trading volume", "the dollar's value"], "answer": 0, "explain": "Implied vol from S&P 500 options."},
+   {"type": "mc", "prompt": "'Consensus' means…", "options": ["the average analyst forecast", "the CEO's forecast", "last year's result"], "answer": 0, "explain": "The bar a release is judged against."}
+  ]},
+  "ai": {"title": "What a benchmark really measures", "teach": [{"title": "Benchmarks", "body": "A benchmark is a fixed test set with a scoring rule. Scores are only meaningful if the test is **held out**: never seen in training."}, {"title": "Gotchas", "body": "**Contamination** (test data leaked into training) inflates scores. **Saturation**: when everyone scores ~100%, the benchmark stops separating models."}], "questions": [
+   {"type": "mc", "prompt": "Benchmark contamination means…", "options": ["test questions appeared in training data", "the GPU overheated", "the model was quantised"], "answer": 0, "explain": "The model may have memorised answers."},
+   {"type": "tf", "prompt": "A saturated benchmark is great for comparing frontier models.", "options": ["True", "False"], "answer": 1, "explain": "If all score near the ceiling, it can't separate them."},
+   {"type": "mc", "prompt": "SWE-bench tests…", "options": ["fixing real GitHub issues", "image generation", "speech recognition"], "answer": 0, "explain": "An agentic coding benchmark."},
+   {"type": "mc", "prompt": "Best first step for building a specialised model?", "options": ["Write the evaluation set", "Rent the biggest GPU cluster", "Pick the largest model"], "answer": 0, "explain": "Define what success looks like first."},
+   {"type": "mc", "prompt": "Why can LLM-as-judge be biased?", "options": ["It may prefer longer or self-similar answers", "It cannot read text", "It always scores 0"], "answer": 0, "explain": "Calibrate it against human grades."}
+  ]}
+ },
+ "clusters": {"groups": []}
+}
